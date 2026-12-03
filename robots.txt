@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahkmsk90-glitch.github.io/kairo-cartoon/sitemap.xml
